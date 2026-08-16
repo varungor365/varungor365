@@ -39,9 +39,24 @@ The public repository set spans security research, privacy tools, AI utilities, 
 
 > **Important:** Security-sensitive repositories are provided for education, defensive engineering, authorized testing, and controlled research. Do not use them against systems, accounts, networks, or data without explicit written permission. No repository should be treated as a substitute for a professional security review.
 
-## Collaboration
+## Start here
+
+If you are browsing for a practical project, begin with the repository that matches your goal:
+
+| You want to… | Start with |
+|---|---|
+| Inspect a defensive web-security pattern | [SQLi-Blocker-WAF](https://github.com/varungor365/sqli-blocker-waf) |
+| Send files peer-to-peer without a cloud upload | [Secure-Drop](https://github.com/varungor365/secure-drop) |
+| Explore local encrypted storage | [VaultDestruct](https://github.com/varungor365/vault-destruct) |
+| Audit MCP server configurations | [MCP Audit Scanner](https://github.com/varungor365/mcp-audit-scanner) |
+| Build RAG or LLM tooling | [RAG Eval Studio](https://github.com/varungor365/rag-eval-studio) or [Tiny RAG](https://github.com/varungor365/tiny-rag) |
+| Self-host AI and automation services | [Self-Host Starter](https://github.com/varungor365/self-host-starter) |
+
+## Collaboration and support
 
 I am interested in collaborating on defensive security engineering, secure developer tooling, privacy-preserving applications, systems research, and responsible vulnerability disclosure.
+
+If a repository helps you learn, prototype, or solve a real problem, please **star that specific repository**. Stars help other developers discover the project; a focused issue, discussion, or pull request is even more useful feedback.
 
 * [LinkedIn](https://linkedin.com/in/varungor365)
 * [Email](mailto:varungor365@protonmail.com)
