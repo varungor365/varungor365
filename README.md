@@ -39,6 +39,20 @@ The public repository set spans security research, privacy tools, AI utilities, 
 
 > **Important:** Security-sensitive repositories are provided for education, defensive engineering, authorized testing, and controlled research. Do not use them against systems, accounts, networks, or data without explicit written permission. No repository should be treated as a substitute for a professional security review.
 
+## New practical tools
+
+I am also building five focused utilities for common developer workflows:
+
+| Need | Repository |
+|---|---|
+| Diagnose a broken local project setup | [workspace-doctor](https://github.com/varungor365/workspace-doctor) |
+| Inspect and redact `.env` files safely | [envsafe](https://github.com/varungor365/envsafe) |
+| Catch breaking OpenAPI changes in CI | [openapi-guard](https://github.com/varungor365/openapi-guard) |
+| Draft honest release notes from git history | [release-craft](https://github.com/varungor365/release-craft) |
+| Manage parallel Git worktrees for branches and AI agents | [worktree-flow](https://github.com/varungor365/worktree-flow) |
+
+Each project is intentionally small, local-first where practical, and designed to produce a useful result within minutes of cloning. If one solves a real problem for you, a star helps other developers find it.
+
 ## Start here
 
 If you are browsing for a practical project, begin with the repository that matches your goal:
