@@ -18,7 +18,7 @@ I work across defensive security, privacy-preserving applications, low-level sys
 | **Supply-chain security** | [SupplyGuard](https://github.com/varungor365/supplyguard) | Dependency risk analysis, package intelligence, and defensive review workflows. |
 | **Systems and networking** | [ZeroCopy-Firewall](https://github.com/varungor365/zerocopy-firewall) | eBPF/XDP experimentation, packet filtering, and performance-oriented systems work. |
 | **AI developer tooling** | [Voice-to-App](https://github.com/varungor365/voice-to-app) | Audio transcription, structured generation, and traversal-safe local output. |
-| **Learning platforms** | [PYQ-HUB](https://github.com/varungor365/PYQ-HUB) | A full-stack previous-year-question platform with authentication and study workflows. |
+| **Developer workflow security** | [Actions-Safecheck](https://github.com/varungor365/actions-safecheck) | Read-only GitHub Actions checks for unsafe triggers, permissions, secrets, checkouts, runners, and mutable actions. |
 
 ## Technical interests
 
@@ -35,13 +35,13 @@ My current interests include secure-by-default application design, vulnerability
 
 ## Repository guide
 
-The public repository set spans security research, privacy tools, AI utilities, web applications, and learning projects. Start with the featured projects above, then browse the repository topics and README files for the implementation details, current status, and limitations of each project.
+The public repository set spans security research, privacy tools, AI utilities, web applications, and developer workflow tools. Start with the featured projects above, then browse the repository topics and README files for the implementation details, current status, and limitations of each project.
 
 > **Important:** Security-sensitive repositories are provided for education, defensive engineering, authorized testing, and controlled research. Do not use them against systems, accounts, networks, or data without explicit written permission. No repository should be treated as a substitute for a professional security review.
 
 ## New practical tools
 
-I am also building five focused utilities for common developer workflows:
+I am also building focused utilities for common developer workflows:
 
 | Need | Repository |
 |---|---|
@@ -49,6 +49,7 @@ I am also building five focused utilities for common developer workflows:
 | Inspect and redact `.env` files safely | [envsafe](https://github.com/varungor365/envsafe) |
 | Catch breaking OpenAPI changes in CI | [openapi-guard](https://github.com/varungor365/openapi-guard) |
 | Draft honest release notes from git history | [release-craft](https://github.com/varungor365/release-craft) |
+| Review GitHub Actions workflows before CI | [actions-safecheck](https://github.com/varungor365/actions-safecheck) |
 | Manage parallel Git worktrees for branches and AI agents | [worktree-flow](https://github.com/varungor365/worktree-flow) |
 
 Each project is intentionally small, local-first where practical, and designed to produce a useful result within minutes of cloning. If one solves a real problem for you, a star helps other developers find it.
