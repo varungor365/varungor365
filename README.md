@@ -8,6 +8,19 @@ I work across defensive security, privacy-preserving applications, low-level sys
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/varungor365)
 [![Email](https://img.shields.io/badge/Email-Contact-5B5B5B?style=flat-square&logo=protonmail)](mailto:varungor365@protonmail.com)
 
+## Featured developer tools
+
+Small, local-first utilities for safer and more predictable development workflows:
+
+| Problem | Tool | What it does |
+|---|---|---|
+| A project will not start locally | [workspace-doctor](https://github.com/varungor365/workspace-doctor) | Diagnoses Python, Node.js, and Docker setup signals without installing or uploading anything. |
+| Environment files are hard to share safely | [envsafe](https://github.com/varungor365/envsafe) | Inspects and redacts `.env` files without printing secret values. |
+| API contracts change unexpectedly | [openapi-guard](https://github.com/varungor365/openapi-guard) | Detects selected structural OpenAPI breaking changes in CI. |
+| A workflow may trust too much | [actions-safecheck](https://github.com/varungor365/actions-safecheck) | Lints GitHub Actions triggers, permissions, secrets, checkouts, runners, and action refs. |
+| An MCP server needs a preflight review | [mcp-audit-scanner](https://github.com/varungor365/mcp-audit-scanner) | Performs read-only AST checks on Python MCP server source. |
+| Parallel branches need isolated worktrees | [worktree-flow](https://github.com/varungor365/worktree-flow) | Provides safe Git worktree workflows for humans and AI coding agents. |
+
 ## What I build
 
 | Area | Selected work | Engineering focus |
